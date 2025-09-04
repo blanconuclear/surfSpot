@@ -1,0 +1,40 @@
+/* Oculta el botón original de react-burger-menu */
+.bm-burger-button {
+  display: none;
+}
+
+/* Estilo del contenedor del menú lateral */
+.bm-menu {
+  background: #ffffff;
+  padding: 2rem 1rem;
+  font-size: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Estilo del overlay que oscurece el fondo */
+.bm-overlay {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Ítems del menú */
+.menu-item {
+  display: block;
+  padding: 0.5rem 0;
+  color: #333333;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+/* Hover sobre los ítems del menú */
+.menu-item:hover {
+  text-decoration: underline;
+}
+
+/* Opcional: quitar bordes del botón logout */
+.menu-item button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}

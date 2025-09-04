@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores */
+  --color-principal: #1a1f39;
+  --color-blanco: #ffffff;
+  --color-fuente: #5359af;
+  --color-fuente-hover: #6b71c3;
+}
+
+:root {
+  /* Colores */
+  --color-principal: #1a1f39;
+  --color-blanco: #ffffff;
+  --color-fuente: #5359af;
+
+  /* Tipografía */
+  --fuente-principal: "Poppins", sans-serif;
+}
+
+/* Fuente para todo la web */
+body {
+  font-family: var(--fuente-principal);
+}

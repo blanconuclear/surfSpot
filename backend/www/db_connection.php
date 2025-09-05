@@ -1,6 +1,6 @@
 <?php
 
-$host = 'dbXdebug';
+$host = 'db';
 $dbname = 'surfSpot';
 $username = 'root';
 $password = 'root';
